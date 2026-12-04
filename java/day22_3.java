@@ -1,6 +1,7 @@
 import java.util.Objects;
 
 public class day22_3 {
+    
     //hashcode method in object class
     public static void main(String[] args) {
         student s1 = new student();
@@ -22,7 +23,8 @@ public class day22_3 {
         
         @Override 
         public int hashCode() {
-        return Objects.hash(name, rollno);        }
+        
+            return Objects.hash(name, rollno);        }
 
     }
 }
