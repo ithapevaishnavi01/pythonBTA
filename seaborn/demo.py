@@ -95,3 +95,6 @@ graph.map_lower(sns.kdeplot)
 graph.map_diag(sns.histplot)
 graph.add_legend()
 plt.show()
+
+
+
